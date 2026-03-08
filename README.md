@@ -1,2 +1,18 @@
-# CSS-Poster
-A simple Web Development poster created using HTML and CSS.  It highlights key concepts like Responsive Design, Frontend &amp; Backend, and Modern Technologies.
+# Web Development Poster
+
+A simple and modern **Web Development Poster** created using **HTML and CSS**.
+
+## Technologies Used
+- HTML5  
+- CSS3  
+
+## Features
+- Clean poster layout  
+- Responsive center design  
+- Easy to customize  
+
+## How to Use
+Open `index.html` in any web browser.
+
+## Author
+Yachi Prajapati
